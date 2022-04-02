@@ -6,7 +6,7 @@
 |next here           |link|
 |and                 |so on|
 
-### Git commit messages
+## Git commit messages
 
 conventions
 
