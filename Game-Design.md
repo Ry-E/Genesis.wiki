@@ -5,19 +5,19 @@ a beauty of a game. a good game is a well thought out game. down to every pixel.
 ## Inspo
 Here we can post examples of game aesthetics we like (the **looks** and **motion/feel** of the game)  
 
-### Discussion
+#### Discussion
 Team review of inspo
 
 ## Mock ups
 Our initial sketches/prototypes 
 
-### Discussion
+#### Discussion
 
 # Physics
 
 ## Inspo
 
-### Discussion
+#### Discussion
 
 # Controls
 
