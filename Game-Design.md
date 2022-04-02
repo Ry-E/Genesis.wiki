@@ -1,4 +1,4 @@
-a beauty of a game. a good game is a well thought out game. down to every pixel. so lets be thorough and beaurocratic in our game design decisions, step by step. 
+A beauty of a game. A good game is a well-thought-out game, down to every pixel. So, let us be thorough and beaurocratic in our game design decisions step by step. 
 
 # Aesthetics   
 
