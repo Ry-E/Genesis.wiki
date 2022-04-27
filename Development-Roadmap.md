@@ -1,7 +1,16 @@
 *** INCLUDE TIMELINE GRAPHIC ***
+^with summary description of each point in timeline 
 
-summary description of each point in timeline 
+## Tech Stack 
+### Frontend 
+React (web app) 
+PixiJS (game app)
+Aseprite (asset creation) 
+Typescript
 
-Game frontend / asset design : PixiJS + Aseprite
-
-Backend: Go + MongoDB + PostgreSQL + Ethereum + IPFS
+### Backend
+Go + go-socket.io + fiber-websocket 
+MongoDB 
+PostgreSQL 
+Ethereum 
+IPFS
